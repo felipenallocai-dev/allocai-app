@@ -1,0 +1,2 @@
+# allocai-app
+frontend AllocAI
